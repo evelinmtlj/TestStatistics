@@ -1,4 +1,5 @@
 import java.sql.SQLOutput;
+import java.util.Arrays;
 
 public class Main {
     public static void main(String[] args){
@@ -10,7 +11,7 @@ public class Main {
         int highScore = 0;
         int lowest = 100;
         int sum = 0;
-        float average = (float) sum / scores.length;
+
 
         for(int score: scores) {
             highScore = Math.max(highScore, score);
@@ -18,6 +19,8 @@ public class Main {
 
 
              }
+
+double average = Arrays.stream(scores).average().getAsDouble();
              System.out.println("The new highest is:" + highScore);
             System.out.println("The new lowest is: " + lowest);
         System.out.println("The average is: " + average);
